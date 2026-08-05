@@ -1,6 +1,6 @@
-# FinSight — AI-Powered S&P 500 Data Exploration
+# quantsmith — AI-Powered S&P 500 Data Exploration
 
-FinSight is a **coding agent** that answers natural-language questions about
+quantsmith is a **coding agent** that answers natural-language questions about
 S&P 500 stocks. You ask something in plain English — *"What was Exxon's worst
 drawdown, and is it correlated with Xcel Energy?"* — and the agent plans, writes
 Python that runs in a secure sandbox, composes financial tools, and explains the
@@ -34,7 +34,7 @@ Built for the **Open Avenues Build Fellowship — AI-Powered Data Exploration**.
 This project intentionally extends the workshop demo rather than copying it:
 
 1. **Domain-specific derived-metric tools.** The in-class agent had generic
-   filter/group/plot primitives. FinSight adds a finance metric layer (returns,
+   filter/group/plot primitives. quantsmith adds a finance metric layer (returns,
    volatility, drawdown, Sharpe, correlation) — quantities that don't exist as
    raw columns and must be *derived*, which is exactly where a coding agent
    earns its keep.
