@@ -38,12 +38,11 @@ This project intentionally extends the workshop demo rather than copying it:
    volatility, drawdown, Sharpe, correlation) — quantities that don't exist as
    raw columns and must be *derived*, which is exactly where a coding agent
    earns its keep.
-2. **A smarter sandbox.** The in-class demo blocked *all* imports, so the agent
-   repeatedly emitted `import numpy` and failed. FinSight **pre-injects pandas
-   and numpy** into the execution namespace and states this in the system
-   prompt, while still blocking the dangerous surface (file I/O, `os`/`sys`,
-   networking, `eval`/`exec`, dunder escapes). This removes the most common
-   failure mode from the class demo.
+2. **A secure sandbox tuned for data work.** quantsmith **pre-injects pandas
+   and numpy** into the execution namespace and documents this in the system
+   prompt, so the agent can compose analytical code naturally while file I/O,
+   `os`/`sys`, networking, `eval`/`exec`, and dunder escapes remain blocked.
+   This keeps generated code both expressive and safe.
 3. **A review/robustness pass** layered on top of the ReAct loop.
 4. **A real, messy dataset** with a non-trivial 3-row header that the loader
    handles cleanly.
